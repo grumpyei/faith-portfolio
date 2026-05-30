@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">AR</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- Floating Social Buttons -->
+  <div class="floating-social" aria-label="Social Links">
+    <a href="#" aria-label="LinkedIn" class="social-float">in</a>
+    <a href="#" aria-label="GitHub" class="social-float">gh</a>
+    <a href="#" aria-label="Twitter" class="social-float">tw</a>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Home">AR</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Timeline</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <span class="theme-icon">◐</span>
+        </button>
+        <a href="#" class="btn-resume" aria-label="Download Resume">Resume ↓</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+      <ul role="list">
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#services" class="mobile-link">Services</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#experience" class="mobile-link">Timeline</a></li>
+        <li><a href="#testimonials" class="mobile-link">Reviews</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section id="hero" aria-label="Introduction">
+      <div class="hero-bg-shape"></div>
+      <div class="hero-bg-dots"></div>
+      <div class="hero-container">
+        <div class="hero-text reveal-left">
+          <span class="hero-eyebrow">Hello, I'm</span>
+          <h1 class="hero-name">Alex <em>Rivera</em></h1>
+          <div class="typing-wrapper" aria-live="polite">
+            <span class="typing-prefix">I craft </span>
+            <span id="typing-text" class="typing-highlight"></span>
+            <span class="typing-cursor">|</span>
+          </div>
+          <p class="hero-bio">
+            A multidisciplinary creative — weaving together web development, 
+            research writing, and compelling content to help brands and individuals 
+            tell their stories with clarity and impact.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal-right">
+          <div class="hero-img-wrapper">
+            <div class="hero-img-decoration"></div>
+            <img src="https://i.pravatar.cc/400?img=12" alt="Alex Rivera — Profile Photo" class="hero-img" loading="eager" />
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              Available for work
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ABOUT ═══════════ -->
+    <section id="about" aria-label="About Me">
+      <div class="section-container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Who I Am</span>
+          <h2 class="section-title">About <em>Me</em></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal-left">
+            <p class="about-lead">
+              I'm a passionate student, freelancer, and aspiring professional 
+              based in the Philippines — driven by curiosity and a love for learning.
+            </p>
+            <p>
+              My journey spans academic research, digital content creation, and 
+              front-end web development. Whether I'm crafting a compelling essay, 
+              building a clean webpage, or designing social media graphics — I bring 
+              the same energy: intentional, thorough, and deadline-driven.
+            </p>
+            <p>
+              When I'm not working on projects, you'll find me reading non-fiction, 
+              experimenting with design tools, or mentoring fellow students through 
+              academic challenges.
+            </p>
+            <p class="about-goal">
+              <strong>Goal:</strong> To build a career at the intersection of 
+              technology, communication, and creative writing — contributing meaningful 
+              work to organizations that value both precision and imagination.
+            </p>
+          </div>
+          <div class="about-stats reveal-right">
+            <div class="stat-card">
+              <span class="stat-num" data-target="24">0</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-target="8">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-target="40">0</span>
+              <span class="stat-label">Writing Pieces</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-target="3">0</span>
+              <span class="stat-label">Years of Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SKILLS ═══════════ -->
+    <section id="skills" aria-label="Skills">
+      <div class="section-container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">What I Do</span>
+          <h2 class="section-title">My <em>Skills</em></h2>
+        </div>
+        <div class="skills-grid">
+
+          <div class="skill-card reveal-up" style="--delay:0.05s">
+            <div class="skill-icon">⟨/⟩</div>
+            <h3 class="skill-cat">Web Development</h3>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>HTML & CSS</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>JavaScript</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Responsive Design</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal-up" style="--delay:0.10s">
+            <div class="skill-icon">✍</div>
+            <h3 class="skill-cat">Writing & Research</h3>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Academic Writing</span><span class="skill-pct">92%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Research & Analysis</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Proofreading</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal-up" style="--delay:0.15s">
+            <div class="skill-icon">◈</div>
+            <h3 class="skill-cat">Graphic Design</h3>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Canva</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Adobe Photoshop</span><span class="skill-pct">65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Figma</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal-up" style="--delay:0.20s">
+            <div class="skill-icon">▶</div>
+            <h3 class="skill-cat">Content Creation</h3>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Blog Writing</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Social Media</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>SEO Basics</span><span class="skill-pct">72%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal-up" style="--delay:0.25s">
+            <div class="skill-icon">▦</div>
+            <h3 class="skill-cat">Microsoft Office</h3>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Word & Docs</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Excel / Sheets</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>PowerPoint</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal-up" style="--delay:0.30s">
+            <div class="skill-icon">◎</div>
+            <h3 class="skill-cat">Communication</h3>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Public Speaking</span><span class="skill-pct">82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Team Collaboration</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label-row"><span>Client Relations</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SERVICES ═══════════ -->
+    <section id="services" aria-label="Services">
+      <div class="section-container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">What I Offer</span>
+          <h2 class="section-title">My <em>Services</em></h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal-up" style="--delay:0.05s">
+            <div class="service-icon">📄</div>
+            <h3>Academic Writing</h3>
+            <p>Essays, research papers, thesis chapters, and reports — written with academic rigor and proper citation standards.</p>
+          </div>
+          <div class="service-card reveal-up" style="--delay:0.10s">
+            <div class="service-icon">🔍</div>
+            <h3>Research Assistance</h3>
+            <p>Thorough literature reviews, data gathering, and source synthesis to support your academic or professional research.</p>
+          </div>
+          <div class="service-card reveal-up" style="--delay:0.15s">
+            <div class="service-icon">✏️</div>
+            <h3>Content Writing</h3>
+            <p>Engaging blog posts, articles, product descriptions, and website copy tailored to your audience and brand voice.</p>
+          </div>
+          <div class="service-card reveal-up" style="--delay:0.20s">
+            <div class="service-icon">💻</div>
+            <h3>Basic Web Development</h3>
+            <p>Clean, responsive HTML/CSS/JS websites and landing pages — mobile-first, fast, and easy to maintain.</p>
+          </div>
+          <div class="service-card reveal-up" style="--delay:0.25s">
+            <div class="service-icon">🗂️</div>
+            <h3>Virtual Assistance</h3>
+            <p>Email management, scheduling, document formatting, and administrative support to keep your workflow running smoothly.</p>
+          </div>
+          <div class="service-card reveal-up" style="--delay:0.30s">
+            <div class="service-icon">📊</div>
+            <h3>Data Entry</h3>
+            <p>Accurate, efficient data entry and organization in Excel, Google Sheets, or databases — with attention to detail.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ PROJECTS ═══════════ -->
+    <section id="projects" aria-label="Projects Portfolio">
+      <div class="section-container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">My Work</span>
+          <h2 class="section-title">Featured <em>Projects</em></h2>
+        </div>
+
+        <!-- Search + Filter -->
+        <div class="projects-controls reveal-up">
+          <input type="search" id="project-search" placeholder="Search projects…" aria-label="Search projects" />
+          <div class="filter-btns" role="group" aria-label="Filter by category">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Dev</button>
+            <button class="filter-btn" data-filter="writing">Writing</button>
+            <button class="filter-btn" data-filter="research">Research</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+
+          <article class="project-card" data-category="web" data-title="personal portfolio website">
+            <div class="project-img-wrap">
+              <img src="https://picsum.photos/seed/port/600/380" alt="Personal Portfolio Website" loading="lazy" />
+              <div class="project-overlay">
+                <a href="#" class="btn-demo">Live Demo ↗</a>
+                <a href="#" class="btn-gh">GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Web Dev</span>
+              <h3>Personal Portfolio Website</h3>
+              <p>A fully responsive portfolio site built with semantic HTML5, CSS3, and Vanilla JS — optimized for performance and accessibility.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="research" data-title="climate change impact study">
+            <div class="project-img-wrap">
+              <img src="https://picsum.photos/seed/climate/600/380" alt="Climate Change Research" loading="lazy" />
+              <div class="project-overlay">
+                <a href="#" class="btn-demo">View Paper ↗</a>
+                <a href="#" class="btn-gh">GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Research</span>
+              <h3>Climate Change Impact Study</h3>
+              <p>An 8,000-word research paper examining socioeconomic impacts of climate change in Southeast Asia — published in a student journal.</p>
+              <div class="project-tech">
+                <span>APA 7</span><span>SPSS</span><span>Literature Review</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="writing" data-title="travel blog series">
+            <div class="project-img-wrap">
+              <img src="https://picsum.photos/seed/travel/600/380" alt="Travel Blog Series" loading="lazy" />
+              <div class="project-overlay">
+                <a href="#" class="btn-demo">Read Blog ↗</a>
+                <a href="#" class="btn-gh">GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Writing</span>
+              <h3>Travel Blog Series</h3>
+              <p>A 12-part blog series covering sustainable travel in the Philippines — averaging 1,200 words per post with SEO optimization.</p>
+              <div class="project-tech">
+                <span>WordPress</span><span>SEO</span><span>Copywriting</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="design" data-title="brand identity kit">
+            <div class="project-img-wrap">
+              <img src="https://picsum.photos/seed/brand/600/380" alt="Brand Identity Kit" loading="lazy" />
+              <div class="project-overlay">
+                <a href="#" class="btn-demo">View Kit ↗</a>
+                <a href="#" class="btn-gh">GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Design</span>
+              <h3>Brand Identity Kit</h3>
+              <p>Complete visual identity for a local café startup — including logo, color palette, typography guide, and social media templates.</p>
+              <div class="project-tech">
+                <span>Canva</span><span>Figma</span><span>Branding</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web" data-title="e-commerce landing page">
+            <div class="project-img-wrap">
+              <img src="https://picsum.photos/seed/ecom/600/380" alt="E-Commerce Landing Page" loading="lazy" />
+              <div class="project-overlay">
+                <a href="#" class="btn-demo">Live Demo ↗</a>
+                <a href="#" class="btn-gh">GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Web Dev</span>
+              <h3>E-Commerce Landing Page</h3>
+              <p>A high-converting product landing page for a local artisan shop — with cart UI, animations, and mobile-first design.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="writing" data-title="technical documentation guide">
+            <div class="project-img-wrap">
+              <img src="https://picsum.photos/seed/docs/600/380" alt="Technical Documentation" loading="lazy" />
+              <div class="project-overlay">
+                <a href="#" class="btn-demo">View Docs ↗</a>
+                <a href="#" class="btn-gh">GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Writing</span>
+              <h3>Technical Documentation Guide</h3>
+              <p>A comprehensive user guide for an internal HR platform — written in plain language with step-by-step screenshots and FAQs.</p>
+              <div class="project-tech">
+                <span>Technical Writing</span><span>Google Docs</span><span>UX Writing</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <p class="no-results" id="no-results" style="display:none;">No projects match your search.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════ EXPERIENCE / TIMELINE ═══════════ -->
+    <section id="experience" aria-label="Experience and Education">
+      <div class="section-container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">Experience &amp; <em>Education</em></h2>
+        </div>
+        <div class="timeline">
+
+          <div class="timeline-item reveal-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-tag education">Education</span>
+              <span class="timeline-date">2021 — Present</span>
+              <h3>Bachelor of Arts in Communication</h3>
+              <p class="timeline-org">University of the Philippines, Diliman</p>
+              <p>Focusing on media studies, research methods, and digital communication. Dean's List for 4 consecutive semesters.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-tag work">Work Experience</span>
+              <span class="timeline-date">2023 — Present</span>
+              <h3>Freelance Content Writer & Web Developer</h3>
+              <p class="timeline-org">Self-Employed / Upwork</p>
+              <p>Delivering blog posts, academic assistance, and small web projects to clients across the US, UK, and Southeast Asia.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-tag cert">Certification</span>
+              <span class="timeline-date">2023</span>
+              <h3>Google Digital Marketing Certificate</h3>
+              <p class="timeline-org">Google / Coursera</p>
+              <p>Completed a professional certificate covering SEO, SEM, social media marketing, and analytics fundamentals.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-tag volunteer">Volunteer</span>
+              <span class="timeline-date">2022 — 2023</span>
+              <h3>Content Lead, University Gazette</h3>
+              <p class="timeline-org">UP Diliman Student Publication</p>
+              <p>Led a team of 8 writers, edited 40+ articles, and oversaw digital publication on the student newspaper's website.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-tag cert">Certification</span>
+              <span class="timeline-date">2022</span>
+              <h3>Meta Front-End Developer Certificate</h3>
+              <p class="timeline-org">Meta / Coursera</p>
+              <p>Completed 9-course program covering HTML, CSS, JavaScript, React fundamentals, and UX principles.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-tag work">Work Experience</span>
+              <span class="timeline-date">2022</span>
+              <h3>Marketing Intern</h3>
+              <p class="timeline-org">Bright Ideas Communications, Quezon City</p>
+              <p>Assisted the marketing team with content scheduling, social media analytics reports, and client presentation decks.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ TESTIMONIALS ═══════════ -->
+    <section id="testimonials" aria-label="Client Testimonials">
+      <div class="section-container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">What They Say</span>
+          <h2 class="section-title">Client <em>Reviews</em></h2>
+        </div>
+        <div class="testimonials-wrapper reveal-up">
+          <div class="testimonials-track" id="testimonials-track" aria-live="polite">
+
+            <div class="testimonial-slide" role="group" aria-label="Testimonial 1 of 4">
+              <div class="testimonial-quote">"</div>
+              <p class="testimonial-text">Alex delivered a 6,000-word research paper in 3 days — well-cited, perfectly formatted, and requiring zero revisions. Absolutely will hire again.</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/60?img=5" alt="Sarah Mitchell" loading="lazy" />
+                <div>
+                  <strong>Sarah Mitchell</strong>
+                  <span>Graduate Student, USA</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide" role="group" aria-label="Testimonial 2 of 4">
+              <div class="testimonial-quote">"</div>
+              <p class="testimonial-text">I needed a landing page fast and Alex nailed it — responsive, beautiful, and delivered ahead of schedule. Great communication throughout.</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/60?img=8" alt="James Tan" loading="lazy" />
+                <div>
+                  <strong>James Tan</strong>
+                  <span>Small Business Owner, Singapore</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide" role="group" aria-label="Testimonial 3 of 4">
+              <div class="testimonial-quote">"</div>
+              <p class="testimonial-text">Our blog traffic doubled after Alex rewrote our content strategy. Every article is engaging, SEO-friendly, and on-brand. Highly recommend!</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/60?img=15" alt="Lena Hoffman" loading="lazy" />
+                <div>
+                  <strong>Lena Hoffman</strong>
+                  <span>Marketing Manager, Germany</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide" role="group" aria-label="Testimonial 4 of 4">
+              <div class="testimonial-quote">"</div>
+              <p class="testimonial-text">Professional, detail-oriented, and genuinely talented. Alex handled our entire content calendar for three months without a single missed deadline.</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/60?img=22" alt="Marco Reyes" loading="lazy" />
+                <div>
+                  <strong>Marco Reyes</strong>
+                  <span>Startup Founder, Philippines</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="testimonial-controls">
+            <button class="t-btn" id="t-prev" aria-label="Previous testimonial">←</button>
+            <div class="t-dots" id="t-dots" aria-label="Testimonial navigation"></div>
+            <button class="t-btn" id="t-next" aria-label="Next testimonial">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ACHIEVEMENTS ═══════════ -->
+    <section id="achievements" aria-label="Achievements">
+      <div class="section-container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Milestones</span>
+          <h2 class="section-title">Key <em>Achievements</em></h2>
+        </div>
+        <div class="achievements-grid">
+          <div class="achievement-card reveal-up" style="--delay:0.05s">
+            <div class="ach-icon">🏆</div>
+            <div class="ach-body">
+              <div class="ach-date">March 2024</div>
+              <h3>Dean's List — 4th Consecutive Semester</h3>
+              <p>Maintained academic excellence with a GWA of 1.45 out of a 5.0 scale at UP Diliman.</p>
+            </div>
+          </div>
+          <div class="achievement-card reveal-up" style="--delay:0.10s">
+            <div class="ach-icon">📝</div>
+            <div class="ach-body">
+              <div class="ach-date">November 2023</div>
+              <h3>Published in Student Research Journal</h3>
+              <p>Research paper on digital misinformation accepted and published in the UPCSA Annual Journal.</p>
+            </div>
+          </div>
+          <div class="achievement-card reveal-up" style="--delay:0.15s">
+            <div class="ach-icon">🌟</div>
+            <div class="ach-body">
+              <div class="ach-date">August 2023</div>
+              <h3>Top Rated Plus on Upwork</h3>
+              <p>Achieved Top Rated Plus status with a 100% Job Success Score across 20+ completed contracts.</p>
+            </div>
+          </div>
+          <div class="achievement-card reveal-up" style="--delay:0.20s">
+            <div class="ach-icon">🎖️</div>
+            <div class="ach-body">
+              <div class="ach-date">May 2022</div>
+              <h3>Best Essay — Campus Writing Contest</h3>
+              <p>Won 1st place in the University-wide English Essay Writing Competition with 200+ participants.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CONTACT ═══════════ -->
+    <section id="contact" aria-label="Contact">
+      <div class="section-container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's <em>Talk</em></h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <p class="contact-lead">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+            <div class="contact-detail">
+              <span class="contact-icon">✉</span>
+              <div>
+                <strong>Email</strong>
+                <span>alex.rivera@email.com</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <span>Angeles City, Philippines</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-icon">⏱</span>
+              <div>
+                <strong>Response Time</strong>
+                <span>Within 24 hours</span>
+              </div>
+            </div>
+            <div class="contact-socials">
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+              <a href="#" aria-label="GitHub">GitHub</a>
+              <a href="#" aria-label="Twitter">Twitter</a>
+              <a href="#" aria-label="Upwork">Upwork</a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal-right">
+            <div id="form-success" class="form-success" role="alert" aria-live="polite" style="display:none;">
+              <span>✓</span> Your message was sent! I'll get back to you within 24 hours.
+            </div>
+            <div id="form-error" class="form-error" role="alert" aria-live="polite" style="display:none;">
+              <span>✕</span> Please fix the errors below and try again.
+            </div>
+
+            <form id="contact-form" novalidate aria-label="Contact form">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" />
+                <span class="field-error" id="name-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" />
+                <span class="field-error" id="email-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+                <span class="field-error" id="subject-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…"></textarea>
+                <span class="field-error" id="message-error"></span>
+              </div>
+              <button type="submit" class="btn-submit" id="submit-btn">
+                <span id="submit-text">Send Message</span>
+                <span id="submit-loading" style="display:none;">Sending…</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">AR</span>
+          <p>Student · Freelancer · Creator<br/>Based in the Philippines</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <h4>Quick Links</h4>
+          <ul role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Timeline</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-social">
+          <h4>Connect</h4>
+          <div class="footer-social-links">
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+            <a href="#" aria-label="Upwork">Upwork</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Alex Rivera. All rights reserved.</p>
+        <p>Designed &amp; built with ♥ using HTML, CSS &amp; Vanilla JS.</p>
+      </div>
+    </div>
+    <button id="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
